@@ -1,4 +1,4 @@
-# Namyeol Lee (Leo)
+# NamRyul Lee (Leo)
 
 **Backend / Platform Engineer · Product Builder** — 17 years across security, digital identity, and onchain finance.
 
@@ -9,5 +9,3 @@
 - 🤖 AI-native workflow: shipped 1,000+ features solo in 9 months with Claude Code
 
 > Most of my career lives in private/corporate repos — happy to walk through architecture in conversation.
-
-📫 leo@playcamp.io
